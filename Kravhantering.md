@@ -1,3 +1,0 @@
-# Krav:
-
-krav ett test
