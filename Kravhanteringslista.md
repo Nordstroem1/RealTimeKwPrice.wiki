@@ -1,17 +1,24 @@
-_-:- = istället för att skriva samma sak fler gånger_
-### Kravhantering
-En **användare **ska kunna skapa en användare.
--:- logga in.
--:- ta bort SIN användare.
--:- redigera SIN användare.
--:- ska kunna se elpriset i sin region.
-En användare skapas alltid i sin user roll och blir sedan tilldelad admin om så är fallet.
+Kravhantering
+Användare
+En användare ska kunna:
 
-En **Admin **ska kunna ta bort en användare.
--:- redigera en användare.
--:- ta bort en användare.
--:- ge en user admin behörighet.
+Skapa en användare.
+Logga in.
+Ta bort SIN användare.
+Redigera SIN användare.
+Se elpriset i sin region.
+Notering:
 
-En **SuperAdmin** ska kunna ta bort en Admin/användare.
--:- ta bort admin behörighet.
--:- ge admin behörighet.
+En användare skapas alltid med rollen user och kan senare tilldelas admin-behörighet.
+Admin
+En Admin ska kunna:
+
+Ta bort en användare.
+Redigera en användare.
+Ge en användare admin-behörighet.
+SuperAdmin
+En SuperAdmin ska kunna:
+
+Ta bort en Admin eller användare.
+Ta bort admin-behörighet.
+Ge admin-behörighet.
